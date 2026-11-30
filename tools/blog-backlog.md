@@ -59,7 +59,7 @@ Update Nov 2 (evening):
 | 26 | What is an AI SDR, and what it can't do yet | "ai sdr meaning", "what is ai sdr agent" | AC; Bing "ai sdr" 219 | AB | B | todo |
 | 27 | How to test a sales candidate's English (beyond the CV) | "english test for sales reps" | Supports GSC native-speaker query | T | B | todo |
 | 28 | When to stop founder-led sales and bring in outbound help | "when to hire first sdr" | Founder threads; SignalFire, SaaStr | AB | B | todo |
-| 29 | What counts as a qualified meeting? Define it before launch | "what is a qualified meeting" | Buyer guides say most agency disputes are definition disputes | AB | B | todo |
+| 29 | What counts as a qualified meeting? Define it before launch | "what is a qualified meeting" | Buyer guides say most agency disputes are definition disputes | AB | B | draft |
 | 30 | Lead generation for consulting firms and high-ticket services | "lead generation for consulting companies / business consultants" | AC; ICP | AB | B | todo |
 | 31 | SDR ramp time: how long until a new rep books meetings | "sdr ramp time" | AC | T | B | todo |
 | 32 | Fractional SDR: what it is and when it makes sense | "fractional sdr meaning", "fractional sdr reddit" | AC | T | B | todo |
@@ -86,7 +86,7 @@ Update Nov 2 (evening):
 | 53 | LinkedIn outreach that gets replies | "linkedin outreach" | Bing 63 | AB | C | todo |
 | 54 | Clay agency vs outbound agency: what each one delivers | "clay agency reddit" | AC | AB | C | todo |
 | 55 | Building a sales pipeline from zero | "sales pipeline" | Bing 1,107 (broad) | AB | C | todo |
-| 56 | Hiring through an agency, directly, or through an EOR | "how to hire sales reps in latin america" | Near and South guides | T | C | todo |
+| 56 | Hiring through an agency, directly, or through an EOR | "how to hire sales reps in latin america" | Near and South guides | T | C | draft |
 
 ## High-demand topics left out by the no-prices rule
 These have strong intent, but answering them means quoting figures:
