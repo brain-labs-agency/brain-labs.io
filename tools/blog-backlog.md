@@ -60,10 +60,10 @@ Update Nov 2 (evening):
 | 27 | How to test a sales candidate's English (beyond the CV) | "english test for sales reps" | Supports GSC native-speaker query | T | B | todo |
 | 28 | When to stop founder-led sales and bring in outbound help | "when to hire first sdr" | Founder threads; SignalFire, SaaStr | AB | B | todo |
 | 29 | What counts as a qualified meeting? Define it before launch | "what is a qualified meeting" | Buyer guides say most agency disputes are definition disputes | AB | B | todo |
-| 30 | Lead generation for consulting firms and high-ticket services | "lead generation for consulting companies / business consultants" | AC; ICP | AB | B | todo |
+| 30 | Lead generation for consulting firms and high-ticket services | "lead generation for consulting companies / business consultants" | AC; ICP | AB | B | draft |
 | 31 | SDR ramp time: how long until a new rep books meetings | "sdr ramp time" | AC | T | B | todo |
 | 32 | Fractional SDR: what it is and when it makes sense | "fractional sdr meaning", "fractional sdr reddit" | AC | T | B | todo |
-| 33 | Cold email reply rate benchmarks (and what moves them) | "cold email reply rate average / benchmark" | AC (rates only, no money) | AB | B | todo |
+| 33 | Cold email reply rate benchmarks (and what moves them) | "cold email reply rate average / benchmark" | AC (rates only, no money) | AB | B | draft |
 | 34 | Outsourced SDR vs appointment setting vs lead gen agency | "lead generation agency meaning", "appointment setting companies" | AC; Bing "lead generation agency" 165 | AB | B | todo |
 | 35 | How many meetings should an SDR book per month? | "how many meetings should an sdr book" | AC | T | B | todo |
 | 36 | How to book more sales meetings without adding headcount | "how to book more sales meetings", "how to get more sales meetings" | AC | AB | B | todo |
