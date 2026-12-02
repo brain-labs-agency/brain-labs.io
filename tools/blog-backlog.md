@@ -64,9 +64,9 @@ Update Nov 2 (evening):
 | 31 | SDR ramp time: how long until a new rep books meetings | "sdr ramp time" | AC | T | B | todo |
 | 32 | Fractional SDR: what it is and when it makes sense | "fractional sdr meaning", "fractional sdr reddit" | AC | T | B | todo |
 | 33 | Cold email reply rate benchmarks (and what moves them) | "cold email reply rate average / benchmark" | AC (rates only, no money) | AB | B | todo |
-| 34 | Outsourced SDR vs appointment setting vs lead gen agency | "lead generation agency meaning", "appointment setting companies" | AC; Bing "lead generation agency" 165 | AB | B | todo |
+| 34 | Outsourced SDR vs appointment setting vs lead gen agency | "lead generation agency meaning", "appointment setting companies" | AC; Bing "lead generation agency" 165 | AB | B | draft |
 | 35 | How many meetings should an SDR book per month? | "how many meetings should an sdr book" | AC | T | B | todo |
-| 36 | How to book more sales meetings without adding headcount | "how to book more sales meetings", "how to get more sales meetings" | AC | AB | B | todo |
+| 36 | How to book more sales meetings without adding headcount | "how to book more sales meetings", "how to get more sales meetings" | AC | AB | B | draft |
 | 37 | SDR vs BDR: the difference and which one you need | "sdr vs bdr" | AC; Bing "bdr" 10K (noisy) | T | B | todo |
 | 38 | Cold calling in 2026: does it still work for B2B? | "what is cold calling", "cold calling meaning" | Bing "cold calling" 2,834, "what is cold calling" 1,021 | T | B | todo |
 | 39 | Hiring appointment setters: what to look for and what to avoid | "hire appointment setters", "hire appointment setters reddit" | AC; Bing "appointment setter" US 545 | T | B | todo |
