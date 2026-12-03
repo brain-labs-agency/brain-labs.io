@@ -70,9 +70,9 @@ Update Nov 2 (evening):
 | 37 | SDR vs BDR: the difference and which one you need | "sdr vs bdr" | AC; Bing "bdr" 10K (noisy) | T | B | todo |
 | 38 | Cold calling in 2026: does it still work for B2B? | "what is cold calling", "cold calling meaning" | Bing "cold calling" 2,834, "what is cold calling" 1,021 | T | B | todo |
 | 39 | Hiring appointment setters: what to look for and what to avoid | "hire appointment setters", "hire appointment setters reddit" | AC; Bing "appointment setter" US 545 | T | B | todo |
-| 40 | AI cold calling agents: what they can and can't do | "ai cold calling agent / software" | AC | AB | B | todo |
+| 40 | AI cold calling agents: what they can and can't do | "ai cold calling agent / software" | AC | AB | B | draft |
 | 41 | Hiring a remote SDR: what to change in your process | "hire remote sdr" | AC | T | B | todo |
-| 42 | Pipeline generation strategy for small sales teams | "pipeline generation strategy", "pipeline generation ai" | AC | AB | B | todo |
+| 42 | Pipeline generation strategy for small sales teams | "pipeline generation strategy", "pipeline generation ai" | AC | AB | B | draft |
 | 43 | Bilingual sales reps for Spanish-speaking US markets | "bilingual sdr", "bilingual sales jobs" | AC | T | B | todo |
 | 44 | Sales staff augmentation: adding reps without a long hiring cycle | "staff augmentation companies" (sales) | AC | T | B | todo |
 | 45 | Account research before the first email: what to look for | "how to research accounts for outbound" | Supports Agent Base (Scout and Lens) | AB | B | todo |
