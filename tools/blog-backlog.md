@@ -75,8 +75,8 @@ Update Nov 2 (evening):
 | 42 | Pipeline generation strategy for small sales teams | "pipeline generation strategy", "pipeline generation ai" | AC | AB | B | todo |
 | 43 | Bilingual sales reps for Spanish-speaking US markets | "bilingual sdr", "bilingual sales jobs" | AC | T | B | todo |
 | 44 | Sales staff augmentation: adding reps without a long hiring cycle | "staff augmentation companies" (sales) | AC | T | B | todo |
-| 45 | Account research before the first email: what to look for | "how to research accounts for outbound" | Supports Agent Base (Scout and Lens) | AB | B | todo |
-| 46 | Why AI SDRs struggle with niche ICPs and small markets | "ai sdr niche b2b" | Review sites: tools shine only with large TAMs | AB | B | todo |
+| 45 | Account research before the first email: what to look for | "how to research accounts for outbound" | Supports Agent Base (Scout and Lens) | AB | B | draft |
+| 46 | Why AI SDRs struggle with niche ICPs and small markets | "ai sdr niche b2b" | Review sites: tools shine only with large TAMs | AB | B | draft |
 | 47 | What is an SDR? The role explained for founders | "what is an sdr", "sdr meaning sales" | Bing 436 + 440 | T | C | todo |
 | 48 | Outbound sales in 2026: how it works now | "outbound sales" | Bing 284 | AB | C | todo |
 | 49 | Lead generation for coaching and high-ticket programs | "lead generation for coaching business" | AC; ICP (high-ticket coaching) | AB | C | todo |
