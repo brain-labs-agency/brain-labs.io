@@ -78,8 +78,8 @@ Update Nov 2 (evening):
 | 45 | Account research before the first email: what to look for | "how to research accounts for outbound" | Supports Agent Base (Scout and Lens) | AB | B | todo |
 | 46 | Why AI SDRs struggle with niche ICPs and small markets | "ai sdr niche b2b" | Review sites: tools shine only with large TAMs | AB | B | todo |
 | 47 | What is an SDR? The role explained for founders | "what is an sdr", "sdr meaning sales" | Bing 436 + 440 | T | C | todo |
-| 48 | Outbound sales in 2026: how it works now | "outbound sales" | Bing 284 | AB | C | todo |
-| 49 | Lead generation for coaching and high-ticket programs | "lead generation for coaching business" | AC; ICP (high-ticket coaching) | AB | C | todo |
+| 48 | Outbound sales in 2026: how it works now | "outbound sales" | Bing 284 | AB | C | draft |
+| 49 | Lead generation for coaching and high-ticket programs | "lead generation for coaching business" | AC; ICP (high-ticket coaching) | AB | C | draft |
 | 50 | What is a GTM agency, and do you need one? | "gtm agency meaning", "gtm agency reddit" | AC | AB | C | todo |
 | 51 | Appointment setting services: what you get and what to check | "appointment setting services / companies" | AC; Bing "appointment setter" 1,280 (mostly job seekers) | AB | C | todo |
 | 52 | SDR job description template for US companies hiring in LatAm | "sdr job description", "appointment setter job description" | Bing 113 | T | C | todo |
