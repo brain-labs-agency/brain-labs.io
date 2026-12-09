@@ -83,8 +83,8 @@ Update Nov 2 (evening):
 | 50 | What is a GTM agency, and do you need one? | "gtm agency meaning", "gtm agency reddit" | AC | AB | C | todo |
 | 51 | Appointment setting services: what you get and what to check | "appointment setting services / companies" | AC; Bing "appointment setter" 1,280 (mostly job seekers) | AB | C | todo |
 | 52 | SDR job description template for US companies hiring in LatAm | "sdr job description", "appointment setter job description" | Bing 113 | T | C | todo |
-| 53 | LinkedIn outreach that gets replies | "linkedin outreach" | Bing 63 | AB | C | todo |
-| 54 | Clay agency vs outbound agency: what each one delivers | "clay agency reddit" | AC | AB | C | todo |
+| 53 | LinkedIn outreach that gets replies | "linkedin outreach" | Bing 63 | AB | C | draft |
+| 54 | Clay agency vs outbound agency: what each one delivers | "clay agency reddit" | AC | AB | C | draft |
 | 55 | Building a sales pipeline from zero | "sales pipeline" | Bing 1,107 (broad) | AB | C | todo |
 | 56 | Hiring through an agency, directly, or through an EOR | "how to hire sales reps in latin america" | Near and South guides | T | C | todo |
 
