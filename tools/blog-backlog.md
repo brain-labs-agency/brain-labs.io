@@ -85,7 +85,7 @@ Update Nov 2 (evening):
 | 52 | SDR job description template for US companies hiring in LatAm | "sdr job description", "appointment setter job description" | Bing 113 | T | C | todo |
 | 53 | LinkedIn outreach that gets replies | "linkedin outreach" | Bing 63 | AB | C | todo |
 | 54 | Clay agency vs outbound agency: what each one delivers | "clay agency reddit" | AC | AB | C | todo |
-| 55 | Building a sales pipeline from zero | "sales pipeline" | Bing 1,107 (broad) | AB | C | todo |
+| 55 | Building a sales pipeline from zero | "sales pipeline" | Bing 1,107 (broad) | AB | C | draft |
 | 56 | Hiring through an agency, directly, or through an EOR | "how to hire sales reps in latin america" | Near and South guides | T | C | todo |
 
 ## High-demand topics left out by the no-prices rule

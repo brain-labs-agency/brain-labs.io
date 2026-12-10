@@ -21,6 +21,7 @@ Never use page heroes or section images (hero-*.jpg, part-*.jpg) in posts.
 | cover-hire-sales-reps-colombia-argentina-mexico | blog/hire-sales-reps-colombia-argentina-mexico (branded cover) |
 | cover-questions-to-ask-outsourced-sdr-agency | blog/questions-to-ask-outsourced-sdr-agency (branded cover) |
 | cover-nearshore-vs-offshore-sales-teams | blog/nearshore-vs-offshore-sales-teams (branded cover) |
+| cover-building-a-sales-pipeline-from-zero | blog/building-a-sales-pipeline-from-zero (branded cover) |
 | hero-blog | /blog index hero only |
 
 ## Available (unused)
